@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deepstash Learning</title>
+<meta name="theme-color" content="#1e293b">
+<meta name="description" content="Swipe-card spaced-repetition quiz app for personal study decks.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <header class="topbar">
+    <h1>Deepstash</h1>
+    <select id="deckFilter" aria-label="Choose deck"></select>
+  </header>
+
+  <main id="main">
+
+    <section id="statsBar" class="stats-bar">
+      <span id="dueCount">Loading…</span>
+      <span id="reviewedCount"></span>
+    </section>
+
+    <section id="cardArea" class="card-area" hidden>
+      <div id="card" class="card" tabindex="0" role="button" aria-label="Tap to reveal answer">
+        <div class="card-face card-front">
+          <p class="card-label">Question</p>
+          <p id="questionText" class="card-text"></p>
+          <p class="tap-hint">Tap or press Space to reveal</p>
+        </div>
+        <div class="card-face card-back" hidden>
+          <p class="card-label">Answer</p>
+          <p id="answerText" class="card-text"></p>
+          <p class="card-label card-label-sub">Why</p>
+          <p id="explanationText" class="card-explanation"></p>
+          <p id="sourceText" class="card-source"></p>
+        </div>
+      </div>
+
+      <div id="actions" class="actions" hidden>
+        <button id="missedBtn" class="btn btn-missed">✗ Missed it</button>
+        <button id="gotItBtn" class="btn btn-gotit">✓ Got it</button>
+      </div>
+    </section>
+
+    <section id="emptyState" class="empty-state" hidden>
+      <p id="emptyMessage">All caught up.</p>
+    </section>
+
+    <section id="noDecksState" class="empty-state" hidden>
+      <p>No card decks found yet. Drop a <code>cards/*.json</code> file in, run
+      <code>scripts/build-manifest.py</code>, and reload.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span id="installHint" class="install-hint" hidden>
+      Tip: open Chrome's menu and tap "Add to Home screen" to install this.
+    </span>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

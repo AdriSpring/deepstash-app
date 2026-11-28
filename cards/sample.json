@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is spaced repetition?",
+    "answer": "A review schedule that spaces repeat exposures to a fact further apart over time.",
+    "explanation": "Instead of cramming, you see a card again just before you're likely to forget it. Research (Donoghue & Hattie 2021; building on Dunlosky et al. 2013) ranks spaced practice and practice testing as the two most effective study techniques out of ten compared, well above underlining or re-reading.",
+    "source": "sample"
+  },
+  {
+    "question": "In this app, what happens to a card you mark 'Missed it'?",
+    "answer": "It comes back sooner than a card you got right.",
+    "explanation": "The schedule used here is day 1, 3, 7, 14, 30. A miss resets the card to the start of that sequence (next due in 1 day); a hit advances it to the next interval in the sequence, so correct cards get spaced further and further apart.",
+    "source": "sample"
+  },
+  {
+    "question": "Why question-first instead of just showing a fact to swipe past?",
+    "answer": "Because active retrieval (trying to answer) works better than passive reading.",
+    "explanation": "Practice testing — attempting to recall before seeing the answer — consistently outperforms passive restudy in the research base behind this app's design (see the Learning Plan note). A pure 'swipe past facts' feed skips the part that actually builds memory.",
+    "source": "sample"
+  },
+  {
+    "question": "Does this app need the laptop or a server to work day-to-day?",
+    "answer": "No. It's a static site with all logic running in your phone's browser.",
+    "explanation": "Card content is baked into JSON files at publish time and hosted free on GitHub Pages. The spaced-repetition scheduling and review history live in your browser's localStorage. New cards only show up after a new batch is generated and republished, but day-to-day review has zero dependency on this machine being on.",
+    "source": "sample"
+  }
+]

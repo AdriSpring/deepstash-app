@@ -1,0 +1,182 @@
+[
+  {
+    "question": "What is the fundamental framework used to describe how a habit works?",
+    "answer": "The Habit Loop",
+    "explanation": "The habit loop consists of four stages: cue, craving, response, and reward. Understanding this cycle is essential for mastering behavior change.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the term for a strategy where you pair a new habit with an existing one?",
+    "answer": "Habit Stacking",
+    "explanation": "Habit stacking involves identifying a current habit you already do each day and then stacking your new behavior on top of it. This uses the existing neural pathway as a trigger.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "Instead of focusing on what you want to achieve, what should you focus on to create lasting change?",
+    "answer": "Identity-based habits",
+    "explanation": "True behavior change is identity change. Rather than focusing on outcomes like losing weight, focus on becoming the type of person who never misses a workout.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What rule suggests that a new habit should take less than two minutes to perform?",
+    "answer": "The Two-Minute Rule",
+    "explanation": "The Two-Minute Rule helps overcome procrastination by making a habit so easy that it's impossible to say no. It focuses on starting the ritual rather than completing the task.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "Which of the Four Laws of Behavior Change involves making a cue obvious?",
+    "answer": "The 1st Law: Make it obvious",
+    "explanation": "The first law focuses on visibility and awareness. If you want to build a habit, you must ensure the trigger is clearly visible in your environment.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "Which of the Four Laws of Behavior Change involves making a craving attractive?",
+    "answer": "The 2nd Law: Make it attractive",
+    "explanation": "This law focuses on motivation. By pairing a necessary habit with something you desire, you increase the likelihood of performing the behavior.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "Which of the Four Laws of Behavior Change involves making a response easy?",
+    "answer": "The 3rd Law: Make it easy",
+    "explanation": "This law focuses on reducing friction. The easier a behavior is to perform, the more likely you are to do it consistently.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "Which of the Four Laws of Behavior Change involves making a reward satisfying?",
+    "answer": "The 4th Law: Make it satisfying",
+    "explanation": "This law focuses on reinforcement. Immediate satisfaction helps lock in the habit loop and encourages repetition.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the term for the invisible forces in your surroundings that trigger habits?",
+    "answer": "Environment design",
+    "explanation": "Environment design is the practice of rearranging your physical space to make good cues obvious and bad cues invisible. It is more effective than relying on willpower.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "To break a bad habit, how should you treat the cue?",
+    "answer": "Make it invisible",
+    "explanation": "Removing the cue is the first step to breaking a bad habit. If you can't see the trigger, you are less likely to experience the craving.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "To break a bad habit, how should you treat the craving?",
+    "answer": "Make it unattractive",
+    "explanation": "By reframing how you view a craving, you can change your relationship with it. Highlighting the benefits of avoiding the bad habit can reduce its appeal.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "To break a bad habit, how should you treat the response?",
+    "answer": "Make it difficult",
+    "explanation": "Increasing friction makes a bad habit harder to perform. This creates a barrier between the craving and the actual behavior.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "To break a bad habit, how should you treat the reward?",
+    "answer": "Make it unsatisfying",
+    "explanation": "If a bad habit has immediate negative consequences or feels unpleasant, you are less likely to repeat it. This breaks the cycle of reinforcement.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What concept describes the cumulative effect of small, daily improvements?",
+    "answer": "Compounding interest",
+    "explanation": "Habits are the compound interest of self-improvement. Small changes may seem insignificant day-to-day, but over time they lead to massive results.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the term for the gap between starting a habit and seeing the results?",
+    "answer": "The Plateau of Latent Potential",
+    "explanation": "Results often lag behind efforts. This plateau is where most people give up, not realizing that the work is being stored for a breakthrough.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is 'friction' in the context of habit formation?",
+    "answer": "Resistance to action",
+    "explanation": "Friction is the number of steps between you and your desired behavior. Reducing friction makes good habits easy, while increasing it makes bad habits hard.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is a 'Temptation Bundling' strategy?",
+    "answer": "Pairing wants with needs",
+    "explanation": "Temptation bundling involves linking an action you want to do with an action you need to do. This leverages the 2nd Law of Behavior Change.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is a 'Implementation Intention'?",
+    "answer": "A plan for when and where",
+    "explanation": "An implementation intention is a specific plan: 'I will [BEHAVIOR] at [TIME] in [LOCATION].' This makes the cue explicit.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the benefit of tracking your habits?",
+    "answer": "Visual proof of progress",
+    "explanation": "Habit tracking provides immediate satisfaction and serves as a visual cue of your progress. It makes the invisible visible.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is 'Goldilocks Rule' in the context of motivation?",
+    "answer": "Working on tasks of optimal difficulty",
+    "explanation": "The Goldilocks Rule states that humans experience peak motivation when working on tasks that are neither too easy nor too hard, but just right.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "How can you use social influence to build better habits?",
+    "answer": "Join a culture where your habit is normal",
+    "explanation": "We tend to adopt the habits of the groups we belong to. Joining a group where your desired behavior is the norm makes it easier to sustain.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the 'Habit Contract'?",
+    "answer": "A commitment with a penalty",
+    "explanation": "A habit contract involves making a formal commitment to a habit, often with an accountability partner and a penalty for failing. This makes the consequence of not acting immediate.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the relationship between systems and goals?",
+    "answer": "Systems are the processes that lead to goals",
+    "explanation": "Goals are about the results you want to achieve; systems are about the processes that lead to those results. Focus on the system to achieve the goal.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What does 'Environment Design' aim to minimize?",
+    "answer": "Friction for good habits",
+    "explanation": "The goal of environment design is to create a seamless path for your desired behaviors by removing any obstacles in your way.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "Why is 'Immediate Reward' important for habit formation?",
+    "answer": "To bridge the gap to long-term benefits",
+    "explanation": "Most good habits have delayed rewards. Adding an immediate, small reward helps satisfy the brain's desire for instant gratification.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is a 'cue' in the habit loop?",
+    "answer": "A trigger for behavior",
+    "explanation": "A cue is a piece of information that predicts a reward. It is the stimulus that tells your brain to initiate a behavior.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is a 'craving' in the habit loop?",
+    "answer": "The motivational force",
+    "explanation": "A craving is the change in internal state that occurs when a cue is perceived. It is the desire to change your current state to a better one.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is a 'response' in the habit loop?",
+    "answer": "The actual habit performed",
+    "explanation": "The response is the actual action or behavior you take in reaction to the craving. It is the execution of the habit.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is a 'reward' in the habit loop?",
+    "answer": "The satisfaction from the habit",
+    "explanation": "The reward is the end goal of every habit. It satisfies the craving and teaches the brain which actions are worth repeating.",
+    "source": "Atomic Habits"
+  },
+  {
+    "question": "What is the most effective way to handle a slip-up in a habit?",
+    "answer": "Never miss twice",
+    "explanation": "Missing once is an accident; missing twice is the start of a new habit. Get back on track immediately to maintain momentum.",
+    "source": "Atomic Habits"
+  }
+]
